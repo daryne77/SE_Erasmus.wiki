@@ -20,7 +20,7 @@ We aim to make a leading social platform in the world of public and private educ
 
 - [Article 2: Features and Requirements](Features-and-Requirements)
 
-- [Article 3: Technological Examination](Technological Examination.md)
+- [Article 3: Technological Examination](Technological-Examination)
 
 - [Article 4: Milestones and Deliverables]()
 
