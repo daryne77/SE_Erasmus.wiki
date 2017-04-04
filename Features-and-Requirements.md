@@ -1,4 +1,4 @@
-[Home](Home.)
+[Home](Home)
 
 ## Initiation and Entry Process: 
  
@@ -18,15 +18,15 @@ These processes may be implemented on a future stage if the stakeholders see fit
 
 ## Goals and Objectives:
 
-•	Create a platform where students and teachers can register, as a student looking for guidance or as a tutor offering his help. 
+- Create a platform where students and teachers can register, as a student looking for guidance or as a tutor offering his help. 
 
-•	Students can search for a topic they want to learn more about, choose a tutor and request a meeting.
+- Students can search for a topic they want to learn more about, choose a tutor and request a meeting.
 
-•	Tutors will have to be approved before being allowed to offer their help.
+- Tutors will have to be approved before being allowed to offer their help.
 
-•       After a session is complete, the tutor will receive an evaluation from the student.
+- After a session is complete, the tutor will receive an evaluation from the student.
 
-•       Reviews and Evaluations help tutors rise to the top.
+- Reviews and Evaluations help tutors rise to the top.
 
 ## Purpose:
 
@@ -34,14 +34,14 @@ Students in an university usually need guidance from a teacher or another studen
 
 ## Project Priorities and Degrees of Freedom: 
 
-The priority is having a platform that allows: registration and requests is fully functional.
+- The priority is having a platform that allows: registration and requests is fully functional.
 
-The implementation method may vary, visual aspects, and other extra features could be decided by the team during implementation and execution.
+- The implementation method may vary, visual aspects, and other extra features could be decided by the team during implementation and execution.
 
 ## Risks and Obstacles to Success:
 
-•	Potential lack of interest from universities/students/teachers.
+- Potential lack of interest from universities/students/teachers.
 
-•	Finding an efficient method for evaluating the tutors can be difficult.
+- Finding an efficient method for evaluating the tutors can be difficult.
 
 [Home](Home)
