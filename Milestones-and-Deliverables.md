@@ -17,14 +17,14 @@
      - Assign tasks for each team member for the first sprint.
 
 - ### First Sprint
-    > Expected Date: 21st April 2017
+    > Expected Date: 28st April 2017
 
      - Finalize front-end design for students and instructors.
      - Translate database relational-model to SQL and build database.
      - Integrate project's technology.
 
 - ### Second sprint
-    > Expected Date: 28th April 2017
+    > Expected Date: 12th May 2017
 
      - Implement back-end process and upload code.
      - Connect Database System to the server.
@@ -32,7 +32,7 @@
 
 
 - ### Finalization
-    > Expected Date: 5th May 2017
+    > Expected Date: 19th May 2017
 
      - Test Project to requirements and constraints.
      - Discuss features and security with stakeholders.
@@ -41,7 +41,7 @@
 
 
 - ### Project Presentation
-   > Expected Date: 12th May 2017
+   > Expected Date: 26th May 2017
 
      - Complete changes and delete testing data.
      - Debug security and patch it
