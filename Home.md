@@ -16,9 +16,9 @@ We aim to make a leading social platform in the world of public and private educ
 ## Directory 
 
 
-- [Article 1: Project Description and Goals](https://github.com/daryne77/SE_Erasmus/wiki/Project-Description-and-Goals)
+- [Article 1: Project Description and Goals](Project-Description-and-Goals)
 
-- [Article 2: Features and Requirements](Features and Requirements.md)
+- [Article 2: Features and Requirements](Features-and-Requirements)
 
 - [Article 3: Technological Examination](Technological Examination.md)
 
