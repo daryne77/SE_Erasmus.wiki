@@ -1,6 +1,5 @@
 # **SmartSchool Systems**
 
-
 In this Technical Plan, The Project Goals, Requirements and Scope will be thoroughly discussed, Major Check points and milestones are listed and the technological and technical background will be examined on an end-user level.
 
 ## Abstract
@@ -42,4 +41,6 @@ Signatures:
 
 *Developers : Elitsa Vrancheva, Adina Teudan, Alexandra Grama, Berk Morkoç, George Marashilian*
 
-*All Rights Reserved 2017*
+> *All Rights Reserved 2017*
+
+---
