@@ -14,9 +14,10 @@ Our network solves a problem connecting those who needs educational guidance wit
 We aim to make a leading social platform in the world of public and private educational institutions on an international level.
 
 
-## Directory ##
+## Directory 
 
-- [Article 1: Project Description and Goals](Project Description and Goals.md)
+
+- [Article 1: Project Description and Goals](Project Description and Goals)
 
 - [Article 2: Features and Requirements](Features and Requirements.md)
 
@@ -25,7 +26,7 @@ We aim to make a leading social platform in the world of public and private educ
 - [Article 4: Milestones and Deliverables]()
 
 
-## Details ##
+## Details 
 
 Project Title: Smart-School
 
