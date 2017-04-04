@@ -40,6 +40,8 @@ If a person wants to be student he is redirected to a page in which there will b
 
 The person will be asked to fill in his email and password. If he is a student it will be redirected to the search again. If the person is an instructor he/she will be redirected to a page with all of his/her requests from students. On the login page there will be also a link for registration and reset password.
 
+---
+
 **Homepage** 
 
 There will be short information about the platform and login and register form.
