@@ -47,4 +47,4 @@ In order to join the program as an instructor, there will be a process (Initiati
 - A rating system will also be implemented to allow students to rate their instructions based on the quality of the class as this will drive instructors to thrive more to acquire more clients.
 - Raise demand by students to urge their universities to become a member in the program and allow them to participate.
 
-[Home](Home.md)
+[Home](Home)
