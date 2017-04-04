@@ -22,7 +22,7 @@ We aim to make a leading social platform in the world of public and private educ
 
 - [Article 3: Technological Examination](Technological-Examination)
 
-- [Article 4: Milestones and Deliverables]()
+- [Article 4: Milestones and Deliverables](Milestones-and-Deliverables)
 
 
 ## Details 
