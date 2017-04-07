@@ -24,6 +24,9 @@ We aim to make a leading social platform in the world of public and private educ
 
      - [Article 4: Milestones and Deliverables](Milestones-and-Deliverables)
 
+- ### Project Analysis and Design:
+
+     - [Article 5: Database Requirements](Database-Requirements)
 
 ## Details 
 
