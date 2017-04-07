@@ -28,8 +28,7 @@ We aim to make a leading social platform in the world of public and private educ
 
      - [Article 5: Database Requirements](Database-Requirements)
 
-     - [https://www.draw.io/?lightbox=1&highlight=0000FF&edit=_blank&layers=1&nav=1&title=SmartSchool.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fdaryne77%2FSE_Erasmus%2Fmaster%2FSmartSchool.xml](Entity-Relation Diagram)
-
+     - [Article 6: Entity-Relation Diagram](https://www.draw.io/?lightbox=1&highlight=0000FF&edit=_blank&layers=1&nav=1&title=SmartSchool.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fdaryne77%2FSE_Erasmus%2Fmaster%2FSmartSchool.xml)
 ## Details 
 
 Project Title: Smart-School
