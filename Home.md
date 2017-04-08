@@ -17,7 +17,7 @@ We aim to make a leading social platform in the world of public and private educ
 
 ## Directory
 
-[Article Q1 Directory Guide](Directory-Guide)
+[Article Q1: Directory Guide](Directory-Guide)
 
 
 - ### Development:
