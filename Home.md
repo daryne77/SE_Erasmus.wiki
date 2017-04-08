@@ -15,33 +15,42 @@ Our network solves a problem connecting those who needs educational guidance wit
 We aim to make a leading social platform in the world of public and private educational institutions on an international level.
 
 
-## Directory 
+## Directory
 
-- ### Project Inception:
-     - [Article 1: Project Description and Goals](Project-Description-and-Goals)
+(Directory Guide)[]
 
-     - [Article 2: Features and Requirements](Features-and-Requirements)
 
-     - [Article 3: Technological Examination](Technological-Examination)
+- ### Team Plan:
 
-     - [Article 4: Milestones and Deliverables](Milestones-and-Deliverables)
+     - [Article A4: Milestones and Deliverables](Milestones-and-Deliverables)
 
-- ### Project Analysis and Design:
+     - [Article B4: Tasks Distribution](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=TasksDistribution.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fdaryne77%2FSE_Erasmus%2Fmaster%2FTasksDistribution.xml) 
 
-     - [Article 5: Database Requirements](Database-Requirements)
+- ### Documentation:
 
-     - [Article 6: Entity-Relation Diagram](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=SmartSchool.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fdaryne77%2FSE_Erasmus%2Fmaster%2FSmartSchool.xml)
+     - [Article A1: Project Description and Goals](Project-Description-and-Goals)
 
-     - [Article 7: Relational-Schema](https://drive.google.com/file/d/0B0yfrHL-iUVvYTY0ZjhfM0MydGM/view)
+     - [Article A2: Features and Requirements](Features-and-Requirements)
 
-     - [Article 8: Tasks Distribution](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=TasksDistribution.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fdaryne77%2FSE_Erasmus%2Fmaster%2FTasksDistribution.xml) 
+     - [Article A3: Technological Examination](Technological-Examination)
 
-     - [Article 9: General Activity Diagram](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=l-Activity.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fdaryne77%2FSE_Erasmus%2Fmaster%2Fl-Activity.xml)
+     - [Article B6: Business Assumptions and Constraints](Business-Assumptions-and-Constraints)
 
-     - [Article 10: Business Assumptions and Constraints](Business-Assumptions-and-Constraints)
+- ### Database:
+
+     - [Article B1: Database Requirements](Database-Requirements)
+
+     - [Article B3: Relational-Schema](https://drive.google.com/file/d/0B0yfrHL-iUVvYTY0ZjhfM0MydGM/view)
+
+- ### Illustrations:
+
+     - [Article B2: Entity-Relation Diagram](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=SmartSchool.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fdaryne77%2FSE_Erasmus%2Fmaster%2FSmartSchool.xml)
+
+     - [Article B5: General Activity Diagram](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=l-Activity.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fdaryne77%2FSE_Erasmus%2Fmaster%2Fl-Activity.xml)
+
+---
 
 ## Details
-
 
 Project Title: Smart-School
 
