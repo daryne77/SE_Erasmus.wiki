@@ -10,7 +10,7 @@ _Documents the technology that we will use in the project._
 
 - A4: Milestones and Deliverables
 
-_We have agreed on dates, tasks are yet to be distributed._
+_We have agreed on dates and contents of each phase._
 
 # Report 2: Phase 2 (Analysis)
 
@@ -29,3 +29,7 @@ _Business rules and assumptions have been written but we may add more during dev
 - B2: Entity-Relation Diagram
 
 _The database diagrams shows our initial design built on the database requirements which also may vary if back-end implementation needed different or more requirements._
+
+-B4: Tasks Distribution
+
+_The Distribution schema is valid for past dates as everyone took their role, but might change for the proposed mock tasks in the future._
