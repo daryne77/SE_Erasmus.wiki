@@ -30,6 +30,6 @@ _Business rules and assumptions have been written but we may add more during dev
 
 _The database diagrams shows our initial design built on the database requirements which also may vary if back-end implementation needed different or more requirements._
 
--B4: Tasks Distribution
+- B4: Tasks Distribution
 
 _The Distribution schema is valid for past dates as everyone took their role, but might change for the proposed mock tasks in the future._
