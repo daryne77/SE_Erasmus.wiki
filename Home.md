@@ -36,15 +36,13 @@ We aim to make a leading social platform in the world of public and private educ
 
      - [Article B6: Business Assumptions and Constraints](Business-Assumptions-and-Constraints)
 
-- ### Database:
-
      - [Article B1: Database Requirements](Database-Requirements)
-
-     - [Article B3: Relational-Schema](https://drive.google.com/file/d/0B0yfrHL-iUVvYTY0ZjhfM0MydGM/view)
 
 - ### Illustrations:
 
      - [Article B2: Entity-Relation Diagram](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=SmartSchool.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fdaryne77%2FSE_Erasmus%2Fmaster%2FSmartSchool.xml)
+
+     - [Article B3: Relational-Schema](https://drive.google.com/file/d/0B0yfrHL-iUVvYTY0ZjhfM0MydGM/view)
 
      - [Article B5: General Activity Diagram](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=l-Activity.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fdaryne77%2FSE_Erasmus%2Fmaster%2Fl-Activity.xml)
 
