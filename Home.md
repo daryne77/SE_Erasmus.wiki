@@ -32,7 +32,7 @@ We aim to make a leading social platform in the world of public and private educ
 
      - [Article 7: Relational-Schema](https://drive.google.com/file/d/0B0yfrHL-iUVvYTY0ZjhfM0MydGM/view)
 
-     - [Article 8: Tasks Distribution](https://www.draw.io/?lightbox=1&target=blank&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Untitled%20Diagram.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fdaryne77%2FSE_Erasmus%2Fmaster%2FUntitled%2520Diagram.xml) 
+     - [Article 8: Tasks Distribution]() 
 
 ## Details
 
