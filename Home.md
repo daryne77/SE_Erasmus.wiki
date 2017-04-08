@@ -36,6 +36,8 @@ We aim to make a leading social platform in the world of public and private educ
 
      - [Article 8: Tasks Distribution](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=TasksDistribution.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fdaryne77%2FSE_Erasmus%2Fmaster%2FTasksDistribution.xml) 
 
+     - [Article 9: General Activity Diagram](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=l-Activity.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fdaryne77%2FSE_Erasmus%2Fmaster%2Fl-Activity.xml)
+
 ## Details
 
 
