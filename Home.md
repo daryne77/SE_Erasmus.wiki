@@ -17,7 +17,7 @@ We aim to make a leading social platform in the world of public and private educ
 
 ## Directory
 
-(Directory Guide)[]
+[Directory Guide](Directory-Guide)
 
 
 - ### Team Plan:
