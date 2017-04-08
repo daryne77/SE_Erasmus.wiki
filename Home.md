@@ -20,11 +20,13 @@ We aim to make a leading social platform in the world of public and private educ
 [Directory Guide](Directory-Guide)
 
 
-- ### Team Plan:
+- ### Development:
 
      - [Article A4: Milestones and Deliverables](Milestones-and-Deliverables)
 
      - [Article B4: Tasks Distribution](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=TasksDistribution.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fdaryne77%2FSE_Erasmus%2Fmaster%2FTasksDistribution.xml) 
+
+     - [Article X2: Reports](Reports)
 
 - ### Documentation:
 
