@@ -15,4 +15,6 @@ The letter indicates the phase of completion
 
 - F: Project Presentation
 
+expect for Q where as these articles are created for phase-unrelated reasons.
+
 The numbers represent the file's order.
