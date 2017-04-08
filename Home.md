@@ -1,6 +1,8 @@
 # **SmartSchool Systems**
 
-In this Technical Plan, The Project Goals, Requirements and Scope will be thoroughly discussed, Major Check points and milestones are listed and the technological and technical background will be examined on an end-user level.
+In this Technical Plan, The Project Goals, Requirements and Scope will be thoroughly discussed, Major Check points and milestones are listed among task distribution and the technological and technical background will be examined on an end-user level.
+
+The directory will have a map to the project's accomplishments and links to completed articles.
 
 ## Abstract
 
