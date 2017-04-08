@@ -1,4 +1,4 @@
-# Report 1: Phase 1 (Inception)
+# Phase 1 (Inception)
 
 Phase one has been completed successfully.
 
@@ -12,7 +12,7 @@ _Documents the technology that we will use in the project._
 
 _We have agreed on dates and contents of each phase._
 
-# Report 2: Phase 2 (Analysis)
+# Phase 2 (Analysis)
 
 Phase two has been completed successfully, we look towards starting the front-end implementation after easter.
 
