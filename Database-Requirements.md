@@ -1,10 +1,10 @@
 ## Entities
 
-*Students
+* Students
          * They are defined by a social security number and we also need to keep record of their name, birth date, phone number, address, avatar, university they attend and any media related to them.
          * Each student has an email address which he will use to login, and a password created upon registration.
 
-*Intructors
+* Instructors
          * They are also defined by a social security number and we are going to keep also basic information about them. An important attribute is "confirmed" that belongs to instructor. Since an instuctor has to go through examination of his/her skill, this attribute keeps the information if he has passed successfully it or not. 
          * Each student has also an email address which he will use to login, and a password created upon registration.
 
@@ -28,7 +28,7 @@ Important attribute is status. A request will either be accepted, declined or st
 
 
 
-*Reviews
+* Reviews
 
     * After completing the request, the student will be asked to review the instructor so it is needed to keep record of the review. It will be in a form of rating. 
 
