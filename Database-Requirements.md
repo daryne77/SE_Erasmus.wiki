@@ -20,9 +20,13 @@
     * An educational institution is defined by an international code. We also need to keep its name, location and any related media. 
 
     * each institution offers a collection of different courses
+
+
 *Requests
        * Requests are defined by id. We also need to keep information about the topic and the description of the request. 
 Important attribute is status. A request will either be accepted, declined or still not processed. 
+
+
 
 *Reviews
 
