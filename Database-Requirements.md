@@ -7,8 +7,11 @@
   
 
 * Instructors 
-         * They are also defined by a social security number and we are going to keep also basic information about them. An important attribute is "confirmed" that belongs to instructor. Since an instuctor has to go through examination of his/her skill, this attribute keeps the information if he has passed successfully it or not. 
-         * Each student has also an email address which he will use to login, and a password created upon registration.
+
+ * They are also defined by a social security number and we are going to keep also basic information about them. An important attribute is "confirmed" that belongs to instructor. Since an instuctor has to go through examination of his/her skill, this attribute keeps the information if he has passed successfully it or not. 
+  * Each student has also an email address which he will use to login, and a password created upon registration.
+
+      
 
 
 * Courses
