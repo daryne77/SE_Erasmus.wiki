@@ -106,10 +106,20 @@ _**Difficulties:**_
 - ### Finalization
     > End Date: 19th May 2017
 
-     - Test Project to requirements and constraints.
-     - Discuss features and security with stakeholders.
-     - Run project real-time and introduce it to students.
+     - **Test Project to requirements and constraints.**
+         * Responsibles:
+             + Entire team
+         * SmartSchool works on browsers and needs instructors and students. Everybody who wants to use SmartSchool should have a username and password. Each person can create an account that cannot be instructor and student simultaneosly.
 
+     - **Discuss features and security with stakeholders.**
+         * Responsibles:
+             + Entire team
+         * Firstly, you need to have an account to use SmartSchool. It forces you to choose  instructor or student. If you need any help about your lesson you choose student, if you want to help students you choose instructor and you register by filling required lines. Your registration informations will be protected and not shared by SmartSchool. If you are a student you create course(s) request and the instructor who wants to help you contacts you. If you are an instructor you can share your specialized tasks or you can search students.
+
+     - **Run project real-time and introduce it to students.**
+         * Responsibles:
+             + Entire team
+         * The Project will be worked by stakeholders and we have already introduced it at the top part.
 
 
 - ### Project Presentation
