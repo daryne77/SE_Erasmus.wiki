@@ -12,14 +12,14 @@
 - ### Project Analysis and Planning
     > Expected Date: 7th April 2017
 
-     - Draw Activity Diagrams (Process) and Entity-Relation Diagrams (Database).
+     - Draw Entity-Relation Diagrams (Database).
      - Set assumptions and constraints, business rules and development requirements.
      - Assign tasks for each team member for the first sprint.
 
 - ### First Sprint
     > Expected Date: 28st April 2017
 
-     - Finalize front-end design for students and instructors.
+     - Implement the front-end design for students and instructors.
      - Translate database relational-model to SQL and build database.
      - Integrate project's technology.
 
