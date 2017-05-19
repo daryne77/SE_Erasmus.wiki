@@ -1,0 +1,87 @@
+- ### Project Inception
+    > End Date: 31st March 2017
+
+     - **Provide project's general context by defining the scope.**
+         * Responsibles:
+             + Entire team
+         * This project means to create an environment to connect the students that need guidance in their educational process with potential tutors.
+         * In the first part of the project was very important to define the requirements, scope and clients in order to have a general idea and to develop it in the proper way.
+
+     - **Explain the integrated technology and it's purpose.**
+         * Responsibles:
+             + Entire team
+         * The technologies that will be used during developing the project will be for backend - Laravel, Eloquent ORM, Composer. For front-end we will use HTML, CSS, JavaScript and some already made plugins based on JavaScript.
+
+     - **Decide the application process.**
+         * Responsibles:
+             + Entire team
+         * One of the most important part was to decide how will the authentification process work because there are two types of accounts. One for instructors and the other one for students. Also we spoke about what are the most important information that we need about the student/instructor for the database.
+         * In this part we established basic parts for the front-end part of the platform:
+             - It has to be simple design
+             - What can the instructor/student do on the profile page
+             - Layout 
+             - There will be requests page
+
+     - **Agree on dates and contents (Milestones and Deliverables).**
+         * Responsibles:
+             + Entire team
+         * After we found out which is the deadline we tried to organise the phase of developing the project in a smart way in order to realize almost everything we established in the beggining. 
+         * When we had a clear idea about the project and after we had discussed everything, each member of the team wrote some parts of the documentation.
+
+_**Difficulties:**_
+* At the beggining was hard to imagine a platform with its details that fits on everyone's thoughts.
+* It was complicated to write all the requirements because for this we needed to know exactly what will the project be and what problems it will solve
+
+- ### Project Analysis and Planning
+    > End Date: 7th April 2017
+
+     - Draw Activity Diagrams (Process) and Entity-Relation Diagrams (Database).
+     - Set assumptions and constraints, business rules and development requirements.
+     - Assign tasks for each team member for the first sprint.
+
+- ### First Sprint
+    > End Date: 28st April 2017
+
+     - **Front-end design for students and instructors.**
+         * Responsibles:
+             + Design: Alexandra Grama, Adina Țeudan
+             + Implementation: Elitsa Vrancheva
+         * The layout of the website was designed (pages, structure, fonts, colours, …), then implemented, for the log-in page, register page, then in the accounts of students and instructors.
+         * We aimed for simplicity and user-friendliness, so that our website would be intuitive and easy to navigate. We avoided clutter and unnecessary details. 
+         * During implementation, we also considered the aspect on mobile devices, as most people access the internet from their mobile phones. We used a responsive layout, to ensure a pleasant experience on any type of device.
+
+     - **Translate database relational-model to SQL and build database.**
+         * Responsibles:
+             + Elitsa Vrancheva, Berk Morkoç
+         * We used the relational-model previously designed in order to translate and build the database upon which our website is relying.
+         * As stated in the technological examination, we used Laravel, Eloquent ORM, Composer for the back-end part, and for the front-end we used HTML, CSS, JavaScript and some already made plugins based on JavaScript.
+
+     - **Integrate project's technology.**
+         * Responsibles:
+             + Elitsa Vrancheva
+         * We created the connection between the back-end and the front-end, in order be able to start working on the functionality of the project.
+         * We had to make sure that the components were functioning properly together before moving on to the second sprint.
+
+- ### Second sprint
+    > End Date: 12th May 2017
+
+     - Implement back-end process and upload code.
+     - Connect Database System to the server.
+     - Create data and environment for testing.
+
+
+- ### Finalization
+    > End Date: 19th May 2017
+
+     - Test Project to requirements and constraints.
+     - Discuss features and security with stakeholders.
+     - Run project real-time and introduce it to students.
+
+
+
+- ### Project Presentation
+   > End Date: 26th May 2017
+
+     - Complete changes and delete testing data.
+     - Debug security and patch it
+     - Present project to stakeholder.
