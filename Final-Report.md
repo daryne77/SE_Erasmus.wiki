@@ -35,9 +35,25 @@ _**Difficulties:**_
 - ### Project Analysis and Planning
     > End Date: 7th April 2017
 
-     - Draw Activity Diagrams (Process) and Entity-Relation Diagrams (Database).
-     - Set assumptions and constraints, business rules and development requirements.
-     - Assign tasks for each team member for the first sprint.
+     - **Draw Activity Diagrams (Process) and Entity-Relation Diagrams (Database).**
+         * Responsibles:
+             + Elitsa Vrancheva, Berk Morkoç
+         * In order for the application to work, since it collects data, it is needed to use database.  Our task for these 2 weeks was to think of the best way to connect the different entities so as to avoid data redundancy, which is extremely important for the performance of the application.
+         * The people, who were working on this part was Elitsa and Berk. After analyzing the requirements of the project, dividing the entities and finding out the relationship between them, we started to draw the Entity-Relation Diagram using Vertabelo. Since defining the right database is one of the most important thing, we had some hard time defining the right relationships. But after the discussion, everything was clear and with the help of diagram, we managed to visualize the data by ER diagram.
+
+     - **Set assumptions and constraints, business rules and development requirements.**
+         * Responsibles:
+             + Alexandra Grama, Adina Țeudan
+         * The assumption we set, which is of fundamental importance, is that the user who registers can be either student or instructor, but not both. Since we don’t have enough time to implement the two-role user, for the first version of the project the user can have only one role.
+         * The important development requirements we set were defining the roles of every person of the team, how are we going to manage the tasks and what is most important to do and finish.
+
+     - **Assign tasks for each team member for the first sprint.**
+         * Responsibles:
+             + George Marashilian, Elitsa Vrancheva
+         * Front-end design: Alexandra Grama and Adina Țeudan.
+         * Front-end implementation: Elitsa Vrancheva. 
+         * Translating the database to relational-model to SQL and building the database: Elitsa Vrancheva and Berk Morkoç.
+         * Setting up the project and integrating the project’s technology: Elitsa Vrancheva.
 
 - ### First Sprint
     > End Date: 28st April 2017
@@ -65,9 +81,26 @@ _**Difficulties:**_
 - ### Second sprint
     > End Date: 12th May 2017
 
-     - Implement back-end process and upload code.
-     - Connect Database System to the server.
-     - Create data and environment for testing.
+     - **Implement back-end process and upload code.**
+         * Responsibles:
+             + 
+         * 
+         *  
+         * 
+
+     - **Connect Database System to the server.**
+         * Responsibles:
+             + 
+         * 
+         * 
+         * 
+
+     - **Create data and environment for testing.**
+         * Responsibles:
+             + 
+         * 
+         * 
+         * 
 
 
 - ### Finalization
